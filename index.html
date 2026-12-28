@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex AI - Your AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="logo">F</div>
+            <h2>Flex AI</h2>
+        </div>
+
+        <button class="new-chat" onclick="newChat()">
+            + New Chat
+        </button>
+
+        <h4>RECENT CHATS</h4>
+        <div id="chatHistory"></div>
+
+        <div class="sidebar-footer">
+            <span>✦ Flex AI Assistant</span>
+            <small>Powered by Gemini</small>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <div>Flex AI <span class="online">● Online</span></div>
+            <button class="clear-btn" onclick="clearChat()">Clear</button>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-logo">F</div>
+                <h1>Welcome to Flex AI</h1>
+                <p>Your personal AI assistant. What can I help you with?</p>
+
+                <div class="suggestions">
+                    <button onclick="suggest('Explain Python in simple words')">
+                        💻 Learn Python
+                    </button>
+
+                    <button onclick="suggest('Give me a creative project idea')">
+                        💡 Creative ideas
+                    </button>
+
+                    <button onclick="suggest('Explain artificial intelligence')">
+                        🤖 Learn AI
+                    </button>
+
+                    <button onclick="suggest('Tell me a fun fact')">
+                        ✨ Fun facts
+                    </button>
+                </div>
+            </div>
+
+            <div id="messages"></div>
+
+        </section>
+
+        <footer class="input-area">
+            <div class="input-box">
+                <textarea id="userInput"
+                    placeholder="Message Flex AI..."
+                    rows="1"></textarea>
+
+                <button id="sendBtn" onclick="sendMessage()">
+                    ➤
+                </button>
+            </div>
+
+            <p>Flex AI can make mistakes. Verify important information.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
